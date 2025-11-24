@@ -13,6 +13,8 @@
 
     <main>
         <p>Ceci est un modèle simple compatible XAMPP.</p>
+        <p>Mise à jour 1 : texte ajouté.</p>
+
         <button onclick="afficherMessage()">Clique ici</button>
         <p id="message"></p>
     </main>
