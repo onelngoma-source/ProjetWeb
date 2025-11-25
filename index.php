@@ -5,6 +5,10 @@
     <title>Mon Projet Web</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<footer>
+    <p>Mise à jour 3 : footer ajouté au site.</p>
+</footer>
+
 <body>
 
     <header>
