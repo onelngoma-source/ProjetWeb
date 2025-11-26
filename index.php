@@ -5,24 +5,41 @@
     <title>Mon Projet Web</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<footer>
-    <p>Mise à jour 3 : footer ajouté au site.</p>
-</footer>
-
 <body>
 
-    <header>
-        <h1>Bienvenue sur mon Projet Web</h1>
-    </header>
+<div class="container">
+    <h2>Créer un compte</h2>
 
-    <main>
-        <p>Ceci est un modèle simple compatible XAMPP.</p>
-        <p>Mise à jour 1 : texte ajouté.</p>
+    <?php
+    // Simulation basique (pas de base de données pour l’instant)
+    if ($_SERVER["REQUEST_METHOD"] === "POST") {
+        $nom = htmlspecialchars($_POST["nom"]);
+        $email = htmlspecialchars($_POST["email"]);
+        $mdp = htmlspecialchars($_POST["mdp"]);
 
-        <button onclick="afficherMessage()">Clique ici</button>
-        <p id="message"></p>
-    </main>
+        echo "<div class='success'>Inscription réussie pour <b>$nom</b> !</div>";
+    }
+    ?>
 
-    <script src="script.js"></script>
+    <form method="POST" action="">
+        <div class="input-group">
+            <label>Nom complet</label>
+            <input type="text" name="nom" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" name="email" required>
+        </div>
+
+        <div class="input-group">
+            <label>Mot de passe</label>
+            <input type="password" name="mdp" required>
+        </div>
+
+        <button type="submit">S'inscrire</button>
+    </form>
+</div>
+
 </body>
 </html>
