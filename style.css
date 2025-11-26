@@ -1,73 +1,124 @@
 body {
     font-family: Arial, sans-serif;
-    background: #f4f4f9;
+    background: linear-gradient(135deg, #0052cc, #33adff);
+    height: 100vh;
     margin: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
 }
 
-.container {
+.wrapper {
+    width: 420px;
+}
+
+.form-container {
+    position: relative;
     background: white;
     padding: 30px;
-    width: 420px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.form {
+    transition: transform 0.5s ease;
+}
+
+.signup {
+    transform: translateX(0);
+}
+
+.login {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    transform: translateX(100%);
+}
+
+#switch:checked ~ .signup {
+    transform: translateX(-100%);
+}
+
+#switch:checked ~ .login {
+    transform: translateX(0);
+}
+
+#switch {
+    display: none;
+}
+
+.toggle {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #0066ff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.toggle:hover {
+    color: #0044bb;
 }
 
 h2 {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
     color: #333;
 }
 
 .input-group {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 label {
-    display: block;
     font-weight: bold;
-    margin-bottom: 6px;
+    display: block;
+    margin-bottom: 5px;
 }
 
 input {
     width: 100%;
     padding: 10px;
     border-radius: 8px;
-    border: 1px solid #aaa;
-    font-size: 15px;
-    transition: 0.2s ease;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.2s;
 }
 
 input:focus {
     border-color: #0066ff;
-    outline: none;
     box-shadow: 0 0 6px rgba(0,102,255,0.3);
+    outline: none;
 }
 
 button {
     width: 100%;
     padding: 12px;
     background: #0066ff;
-    border: none;
     color: white;
-    font-size: 16px;
     border-radius: 8px;
-    cursor: pointer;
+    font-size: 15px;
+    border: none;
     transition: 0.2s;
+    cursor: pointer;
 }
 
 button:hover {
-    background: #0044bb;
+    background: #004ec2;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
 }
 
 .success {
     background: #d4edda;
-    padding: 12px;
-    border-radius: 8px;
-    margin-bottom: 15px;
     color: #155724;
     border: 1px solid #c3e6cb;
 }
