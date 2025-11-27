@@ -66,7 +66,7 @@
                 </div>
 
                 <div class="input-group">
-                    <label>Mot de passe</label>
+                    <label>Mot d passe</label>
                     <input type="password" name="mdp" required>
                 </div>
 
